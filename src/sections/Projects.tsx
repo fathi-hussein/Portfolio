@@ -21,7 +21,7 @@ const projects: Project[] = [
     description:
       'A learning resource directory helping beginners discover courses and learning opportunities.',
     technologies: ['React', 'JavaScript', 'Tailwind CSS'],
-    liveUrl: 'https://fathi-hussein.github.io/Elevate/',
+    liveUrl: "https://elevate-learning-resources.vercel.app/",
     githubUrl: 'https://github.com/fathi-hussein/Elevate',
   },
   {
